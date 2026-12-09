@@ -1,0 +1,35 @@
+{
+  "name": "cinema-lut-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Python & Node CLI to generate 17x17x17 & 33x33x33 .CUBE 3D LUTs for CapCut, DaVinci Resolve, and Premiere Pro",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cinema-lut-cli": "./bin/cinema-lut.mjs",
+    "cinema-lut": "./bin/cinema-lut.mjs"
+  },
+  "files": [
+    "bin/cinema-lut.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "lut",
+    "cube-lut",
+    "color-grading",
+    "capcut",
+    "davinci-resolve",
+    "premiere-pro",
+    "photography",
+    "video-editing",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pjrpjr/cinema-lut-cli.git"
+  },
+  "homepage": "https://zerobox.fastmesh.dev/app/ai-glow-remix?ref=gh_lut_cli"
+}
